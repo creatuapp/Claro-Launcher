@@ -1,0 +1,53 @@
+<resources>
+    <string name="app_name">ClaroHogar</string>
+    <string name="notification_service_label">Silenciador ClaroHogar</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Inicio</string>
+    <string name="nav_all_apps">Otras Apps</string>
+    <string name="nav_care">Cuidado</string>
+    <string name="nav_profiles">Perfiles</string>
+
+    <!-- Home -->
+    <string name="section_frequent_contacts">Contactos frecuentes</string>
+    <string name="section_favorite_apps">Tus apps favoritas</string>
+    <string name="action_add_contact">Agregar contacto</string>
+    <string name="action_add_favorite_app">Elegir apps</string>
+    <string name="action_view_all_apps">Ver todas las apps y categorías</string>
+    <string name="action_call">Llamar</string>
+    <string name="action_message">Mensaje</string>
+    <string name="action_whatsapp">WhatsApp</string>
+    <string name="action_switch_profile">Cambiar perfil</string>
+    <string name="empty_contacts_title">Aún no tienes contactos rápidos</string>
+    <string name="empty_contacts_desc">Agrega a tus familiares, médico o trabajo para llamarlos con un solo toque grande.</string>
+    <string name="empty_favorites_title">Personaliza tu pantalla principal</string>
+    <string name="empty_favorites_desc">Elige las apps que más usas en este perfil para verlas con iconos grandes.</string>
+
+    <!-- Profiles -->
+    <string name="profile_work_name">Horario de Trabajo</string>
+    <string name="profile_rest_name">Descanso y Finde</string>
+    <string name="profile_auto_schedule_title">Cambio automático por horario</string>
+    <string name="profile_auto_schedule_desc">Cambia solo entre Trabajo (entre semana) y Descanso (tardes y fines de semana).</string>
+    <string name="profile_create_new">Crear otro perfil</string>
+
+    <!-- Care: Notifications & Speed -->
+    <string name="care_tab_notifications">Notificaciones</string>
+    <string name="care_tab_cleanup">Acelerar</string>
+    <string name="notifications_service_active">Bloqueo activo</string>
+    <string name="notifications_service_inactive">Activar bloqueo de avisos</string>
+    <string name="notifications_open_settings">Activar en Ajustes</string>
+    <string name="notifications_mute_non_favorites">Silenciar apps no favoritas</string>
+    <string name="cleanup_recommended_title">Apps sugeridas para desinstalar</string>
+    <string name="cleanup_uninstall_button">Desinstalar</string>
+    <string name="cleanup_keep_button">Mantener</string>
+    <string name="cleanup_usage_permission_btn">Mejorar análisis en Ajustes</string>
+
+    <!-- All Apps -->
+    <string name="all_apps_search_hint">Buscar una app por nombre…</string>
+    <string name="all_apps_voice_search">Buscar con voz</string>
+
+    <!-- Visual Accessibility -->
+    <string name="settings_visual_title">Tamaño y visibilidad</string>
+    <string name="settings_set_default_launcher">Usar ClaroHogar como inicio</string>
+    <string name="settings_open_accessibility">Accesibilidad del teléfono</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "ClaroHogar",
+  "description": "Launcher liviano y accesible con iconos grandes personalizables, acceso directo a contactos frecuentes, perfiles de trabajo y descanso, bloqueo de notificaciones molestas y recomendaciones para desinstalar apps sin uso.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
